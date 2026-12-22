@@ -33,10 +33,13 @@ goes out of date. If nothing fits, say in the commit or pull request what you ch
   options and `.libPaths()` carry over between runs (tested 2026-12-22).
 - Stopping a `"parallel"` launcher does not stop its workers; use `killExperimentFuture()` (tested).
 - `"tmux"` runs can drift to the wrong package library until SpaDES.project pull request 274 is merged (tested).
+  If the library it falls back to has a SpaDES.project older than `experiment()`, the run is `DONE` with no result saved:
+  compare `experimentResults()` with the number of `DONE` rows.
   Idle tmux workers stay at their prompt: end their tmux server when the queue is done.
 - **One folder per queue.** Launches from the same folder share a hidden settings file (`.tmux_dots.rds`,
   `.future_dots.rds`, `.sbatch_dots.rds`), so a second experiment sends the first one's later results to its own
-  results folder, overwriting them (seen with tmux; the other two have the same code). Give each its own `queue_path` folder.
+  results folder, overwriting them (seen with tmux; Slurm jobs that start later too). Fix: AllenLarocque/SpaDES.project,
+  branch `upstream/settings-file-per-queue`. Give each its own `queue_path` folder.
 - Release 1.3.0 (`main`) does not have this, although its number is higher. Pin the commit.
 
 ## On a Slurm cluster (DRAC and others)
