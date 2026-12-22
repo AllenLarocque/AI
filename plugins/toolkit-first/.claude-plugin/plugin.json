@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "toolkit-first",
+  "displayName": "SpaDES toolkit first (this fork only)",
+  "version": "0.1.0",
+  "description": "Additions of the AllenLarocque/AI fork: which existing SpaDES function does which job, where this fork differs from the shared skills, and shared drafts on trial before they are merged upstream.",
+  "author": {
+    "name": "Allen Larocque"
+  },
+  "repository": "https://github.com/AllenLarocque/AI",
+  "license": "Apache-2.0",
+  "keywords": [
+    "spades",
+    "r"
+  ]
+}
