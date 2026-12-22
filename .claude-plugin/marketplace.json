@@ -45,6 +45,16 @@
         "documentation",
         "reproducibility"
       ]
+    },
+    {
+      "name": "toolkit-first",
+      "source": "./plugins/toolkit-first",
+      "description": "This fork only: which existing SpaDES function does which job, where this fork differs from the shared skills, and shared drafts on trial.",
+      "category": "research-software",
+      "keywords": [
+        "spades",
+        "r"
+      ]
     }
   ]
 }
